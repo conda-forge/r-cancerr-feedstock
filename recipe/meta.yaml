@@ -3,7 +3,7 @@
 
 package:
   name: r-cancerr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f3b79f3aae795dde32a62583bd3c4c55668c678c823f8634e48de33af48a2acd
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
